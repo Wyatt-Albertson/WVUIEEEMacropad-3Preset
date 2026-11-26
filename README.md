@@ -9,8 +9,14 @@ Params can be changed in the settings to alter the Bluetooth name and Wifi Netwo
 
 Programming of Switches is done via connecting to the captive network that the macropad creates, the details of this connection can be edited in the code
 
+
 Works with most operating systems AFAIK
 
-To-Do 
-- Change microcontroller out for RP2040 clone to allow USB connection (this was dumb on my part not sure why i did this)
+# Preset 3 specific additions
+***
+This version of the macropad code has 3 presets which can be programmed using the web interface.
+
+The presets can be cycles through by long-pressing the rotary encoder button
+
+Additionally, runs key checking in the background with a queue to improve responsiveness of macropad
 
