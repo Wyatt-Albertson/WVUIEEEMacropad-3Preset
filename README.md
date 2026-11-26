@@ -13,7 +13,7 @@ Programming of Switches is done via connecting to the captive network that the m
 Works with most operating systems AFAIK
 
 # Preset 3 specific additions
-***
+
 This version of the macropad code has 3 presets which can be programmed using the web interface.
 
 The presets can be cycles through by long-pressing the rotary encoder button
